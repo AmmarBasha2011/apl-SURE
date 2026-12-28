@@ -1,0 +1,20 @@
+{
+  "name": "SURE",
+  "package": "SUREv1",
+  "version": "1.0.0",
+  "title": "مكتبة SURE للغة APL",
+  "description": "مكتبة SURE للغة APL. كلمات عربية للغة APL تلف حزمة SURE.",
+  "entry": "SURE_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "SUREv1"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "SURE"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-SURE"
+}
